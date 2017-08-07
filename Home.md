@@ -6,8 +6,8 @@
 - [Chapter 1]() # NoLink
 - [Chapter 2](https://github.com/hal0taso/linux_kernel_security/wiki/Chapter-2)
 - [Chapter 3](https://github.com/hal0taso/linux_kernel_security/wiki/Chapter-3)
-- [Chapter 4]() # NoLink
-- [VMPreference](https://github.com/hal0taso/linux_kernel_security/wiki/
+- [Chapter 4](https://github.com/hal0taso/linux_kernel_security/wiki/Chapter-4)
+- [VMPreference](https://github.com/hal0taso/linux_kernel_security/wiki/VM-Preference)
 
 ## 第１章：ユーザ空間でＣ言語プログラミングについて体験する。（１時間）
 
