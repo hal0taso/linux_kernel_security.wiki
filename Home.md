@@ -4,10 +4,10 @@
 すべて自分が後から参照しやすいように各章ごとに投稿をまとめてあります。
 
 - [Chapter 1]() # NoLink
-- [Chapter 2](https://github.com/hal0taso/StudyingLinuxKernelSecurity/wiki/Chapter-2)
-- [Chapter 3](https://github.com/hal0taso/StudyingLinuxKernelSecurity/wiki/Chapter-3)
+- [Chapter 2](https://github.com/hal0taso/linux_kernel_security/wiki/Chapter-2)
+- [Chapter 3](https://github.com/hal0taso/linux_kernel_security/wiki/Chapter-3)
 - [Chapter 4]() # NoLink
-- [VMPreference]() #NoLink
+- [VMPreference](https://github.com/hal0taso/linux_kernel_security/wiki/
 
 ## 第１章：ユーザ空間でＣ言語プログラミングについて体験する。（１時間）
 
