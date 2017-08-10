@@ -152,4 +152,4 @@ echo 1 > /proc/sys/kernel/sysrq
 echo 7 > /proc/sys/kernel/printk
 ```
 
-７番目までクリアできたら、[エイプリルフールに投稿されたメモリリークＤｏＳ脆弱性の話](https://github.com/hal0taso/StudyingLinuxKernelSecurity/wiki/Memo)をします。
+７番目までクリアできたら、[エイプリルフールに投稿されたメモリリークＤｏＳ脆弱性の話](https://github.com/hal0taso/linux_kernel_security/wiki/Memo)をします。
